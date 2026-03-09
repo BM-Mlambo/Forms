@@ -1,0 +1,39 @@
+.Register{
+text-align: center;
+color: brown;
+margin-top: 40px;
+}
+.Registration-Form{
+    width: 350px;
+    margin: auto;
+    background-color:aliceblue ;
+    padding: 25px;
+    border-radius: 12px;
+}
+.Form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.Form-group label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.Form-group input,
+.Form-group select{
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid grey;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: darkgreen;
+}
